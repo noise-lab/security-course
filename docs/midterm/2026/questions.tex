@@ -188,7 +188,7 @@ cookies so that the attack no longer works. A sentence or two of design is enoug
 cryptographic detail is needed.
 
 \answerbox{1.1}{
-\small Exploit: flood the server with connection requests from spoofed or throwaway sources and never follow up; each costs the attacker one small packet and the server 64 KB, so memory runs out first. Redesign: do no work on the first packet; reply with a small cookie derived from the client's address and a secret, and allocate the buffer only when the client returns it, proving it is real and reachable. The client spends effort before the server does.
+\small Exploit: flood the server with connection requests from spoofed or throwaway sources and never follow up; each costs the attacker one small packet and the server 64 KB, so memory runs out first. (Regrade, Nov 24: the question already gives the 64 KB cost, so describing the flood of requests is the full exploit; naming memory exhaustion is not required.) Redesign: do no work on the first packet; reply with a small cookie derived from the client's address and a secret, and allocate the buffer only when the client returns it, proving it is real and reachable. The client spends effort before the server does.
 }
 \eprob
 \end{minipage}\par

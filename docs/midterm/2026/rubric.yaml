@@ -543,7 +543,7 @@ questions:
     height_in: 1.1
     id: '13'
     points: 4.0
-    note: "A sentence or two of design is enough: 'allocate nothing on the first request; allocate only after the client returns or proves something the server sent it' is the SYN-cookie idea and earns full redesign credit without the word cookie or how it is derived (regrade 2026-11-11)."
+    note: "A sentence or two of design is enough: 'allocate nothing on the first request; allocate only after the client returns or proves something the server sent it' is the SYN-cookie idea and earns full redesign credit without the word cookie or how it is derived (regrade 2026-11-11). Exploit (regrade 2026-11-24): the question already states that each request costs the server 64 KB, so a flood of connection requests (from many devices, spoofed, or never completed) is the full exploit; naming memory exhaustion is not required."
     criteria:
     - id: c1
       points: 2

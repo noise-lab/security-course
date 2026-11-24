@@ -196,6 +196,22 @@ Effect: mean 73.0 to 73.4 of 85.
 - Applied to every exam with `grade --parts 8b`, keeping the higher score:
   no score went down. 2 students went up. Note on the part in rubric.yaml.
 
+## Q13 (the 64 KB buffer flood): a flood of requests is the full exploit, class-wide regrade (2026-11-24)
+
+- **Q13, how an attacker exploits a server that allocates 64 KB per
+  connection request.** The rubric's exploit criterion asked for the flood
+  *and* for memory running out. But the question itself already says each
+  request costs the server 64 KB, so an answer that describes flooding the
+  server with connection requests (from many devices, spoofed, or never
+  completed) has given the exploit; that memory runs out follows from the
+  premise. Such an answer now earns the full exploit credit; naming memory
+  exhaustion is not required. The redesign half is unchanged.
+- Applied to every exam with `grade --parts 13`, keeping the higher score:
+  no score went down. 11 students went up on Q13 (10 from the regrade, 1 on
+  reading the scan, where the answer named memory exhaustion but the
+  grader had missed it). Note on the part in rubric.yaml; the model answer
+  in the solutions says the same.
+
 ## Answers added to the solutions on regrade (2026-11-11)
 
 Reasonable, correct answers the original key did not list. Each is now in
@@ -243,3 +259,11 @@ Bigger answer boxes on the final.
   the Q8b class-wide rule above (2 students up); 4 kept as graded with the
   reason given on the issue. Class mean 75.03 → 75.1 (median 75.5 →
   75.625).
+- **2026-11-24.** 4 comments about the midterm on Gradebook issues, all
+  regrade requests; 1 asked for the instructor to read it, and the instructor did. All
+  answered on the issue. Two requests on Q13 led to the class-wide fix
+  above. On individual reading, 7 parts went up across 2 exams (Q6, Q11a,
+  Q12b, Q16, Q21, Q25a, Q25b), each applying the 2026-11-11 notes or
+  giving the benefit of the doubt; 2 parts were already at full credit from
+  the 2026-11-11 fixes. 12 of 60 students went up; nobody went down.
+  Class mean 75.1 → 75.3 of 85 (median 75.625 → 76.125).
