@@ -239,6 +239,8 @@ When generating the exam, expect multiple rounds of revision:
 
 ## Final Checklist
 
+- [ ] Question-type mix table against the most recent exam of the same kind (counts and points per type), shown to the instructor with the key table; every grid of small boxes says what goes in a box
+
 Before considering the exam complete:
 
 - [ ] Total points = 85 (matches midterm)

@@ -214,6 +214,8 @@ decide how it looks**, and nothing is asked that was not taught.
   midterm was the last at 10 pt). The smaller type is for fitting the question
   text; spend the space it frees on answer boxes, not on more questions.
 
+- **Every grid of small labeled boxes says what goes in a box**, in a short parenthetical at the end of the stem ("a word or number per box", "a short phrase per box", "write R, U, or N"), and the instructions carry one sentence saying small boxes take a word, a number, or a short phrase and nothing beyond the box. Students write essays into any unlabeled box.
+
 ## Permitted materials (required, verbatim, in `instructions.tex`)
 
 The policy is set in advance and is the same on every exam. `instructions.tex`
