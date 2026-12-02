@@ -237,6 +237,55 @@ When generating the exam, expect multiple rounds of revision:
 8. **Fit 6 pages** - Trim question text and move to 9 pt type; never shrink answer boxes. Then grow the boxes until every page is full
 9. **Build and verify** - Compile both versions and confirm page count
 
+## Rubric and autograder check (required, after the pre-copy review)
+
+The exam is graded from the copier's scans by `~/src/gradescope` (the
+`grade-exam` skill). Its rubric is generated from this exam's own solutions and
+point values, so it exists before the exam is given, lives in instructor-data
+(never beside the exam in Dropbox, never in this repository until the exam has
+been given), and is checked on a filled-in sample before any real scan arrives.
+
+1. The course config in instructor-data needs an in-class assignment for the
+   exam (`key: final`, `weight: exams`, `in_class: true`, the exam's date as
+   `due:`), so the gradebook has `final_grade` and `final_notes` columns; rebuild
+   the gradebook after adding it.
+2. Create the grading directory next to the midterm's and generate the rubric
+   from the LaTeX (`\prob` points, `\correctanswercircle`, `\yesnoyes`, the
+   solution text in every box):
+
+   ```bash
+   cd ~/src/gradescope
+   .venv/bin/python -m gradescope init ~/Documents/teaching/noise-courses/instructor-data/exams/<YYYY>/security-autumn/final \
+     --source ~/Dropbox/Tmp/exams/security/final/<YYYY> \
+     --scans ~/Dropbox/Tmp/exams/security/final/<YYYY>/exam.pdf \
+     --course-config ~/Documents/teaching/noise-courses/instructor-data/courses/security-autumn<YYYY>.yaml \
+     --key final --title "Security, Privacy, and Consumer Protection Final, Autumn <YYYY>"
+   .venv/bin/python -m gradescope template <exam_dir>    # must print no PROBLEM line
+   .venv/bin/python -m gradescope rubric <exam_dir>
+   .venv/bin/python -m gradescope selftest <exam_dir>    # fills the key into a fake scan and reads it back; must PASS
+   ```
+
+   The `--scans` path is a placeholder until the copier's PDF exists; afterwards
+   set `scans:` in `exam.yaml` to `<exam_dir>/../final-scans/final-master.pdf`.
+3. Read `rubric.yaml` against the exam: every question's points match `\prob`;
+   a yes/no question is split one point for the circle and the rest for the
+   explanation; every written part carries its solution as the criterion. Where
+   the solution credits another answer ("accept B and C"; a yes/no whose
+   explanation can go either way), add a `note:` on that part, and move the
+   circle's point into the explanation when either circle can be right.
+4. Optionally grade the self-test PDF once (`scans:` pointed at
+   `work/selftest/filled.pdf`; `scan`, `read`, `grade`, `report`; about 30 model
+   calls). The key exam scores full marks except where the handwriting font
+   truncated a long model answer. Then delete `scores.csv`, `details.csv`,
+   `review.csv`, `review.html`, `questions/`, `analysis.md` and `work/`.
+5. Commit `exam.yaml`, `rubric.yaml`, `overrides.yaml` and `.gitignore` to
+   instructor-data. The exam stays in Dropbox until it has been given.
+
+Dec 1 2026: done for the first time the night before the final; it found that
+the grading directory and the gradebook column did not exist, and that the
+template detector missed one of the two small feedback boxes (fixed in
+gradescope). Doing it the day the draft is finished leaves time for that.
+
 ## Final Checklist
 
 - [ ] Question-type mix table against the most recent exam of the same kind (counts and points per type), shown to the instructor with the key table; every grid of small boxes says what goes in a box
@@ -253,4 +302,5 @@ Before considering the exam complete:
 - [ ] Case studies test application, not memorization
 - [ ] Both exam.pdf and exam-solution.pdf compile successfully
 - [ ] Solutions are properly hidden/shown using macros
+- [ ] `rubric.yaml` generated into instructor-data from the solutions and points, read against the exam, and `gradescope selftest` passes
 - [ ] Legal terminology is precise and accurate

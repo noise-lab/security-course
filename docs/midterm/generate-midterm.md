@@ -86,6 +86,12 @@ decide how it looks**, and nothing is asked that was not taught.
    most recent past midterm.
 5. Build both versions, validate (below), fix, rebuild until the page count and
    point total are exact.
+6. After the pre-copy review, generate the grading rubric from the exam's
+   solutions and points into instructor-data and self-test the scan pipeline
+   (`gradescope init`, `template`, `rubric`, `selftest`; the course config needs
+   an `in_class: true` assignment with `key: midterm`). The steps are written out
+   under "Rubric and autograder check" in `docs/final/generate-final.md`; they
+   are the same for the midterm with `midterm` in place of `final`.
 
 ## LaTeX conventions (from `feamster.sty`)
 
@@ -345,3 +351,4 @@ question on an under-covered meeting.
 - [ ] At least two diagram questions, each with student and solution images
 - [ ] 6 pages, 85 points, permitted-materials statement verbatim
 - [ ] Files are in Dropbox only; nothing committed
+- [ ] `rubric.yaml` generated into instructor-data from the solutions and points, read against the exam, and `gradescope selftest` passes
