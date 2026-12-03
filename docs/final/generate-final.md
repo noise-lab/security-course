@@ -286,6 +286,15 @@ the grading directory and the gradebook column did not exist, and that the
 template detector missed one of the two small feedback boxes (fixed in
 gradescope). Doing it the day the draft is finished leaves time for that.
 
+## Lessons from the Autumn 2026 finals (both courses)
+
+- **Re-run the autograder check after every change.** A moved box, a new question, or a changed point value changes the template or the rubric. Run `template`, `rubric --force` and `selftest` again, and grade the filled sample once more, before the copies are requested.
+- **Drawn answers must be marked to be graded.** A question answered by drawing in a figure wraps the drawing in `\answerfigure{<model answer>}{<tikz drawing>}` from `feamster.sty`. The macro records the figure's corners, `template` turns them into an image-graded part, and the model compares the student's drawing with the model answer. A drawing without the macro is invisible to the grader.
+- **No rubric part rounds to zero.** A question split across many small boxes gets an exact fraction per box. Read `rubric.yaml` for any part worth 0 or less.
+- **Page 1 breathes**: space above and below the instructions and the name box, even if a question moves to the next page.
+- **Leftover space goes to a select-all or a yes/no**, not a new open-ended question; options short enough not to wrap. The point total stays fixed: a late question takes its points from existing ones.
+- **Figures are legible at copier resolution**: axis labels clear of the axis and at least `\small`, tick labels at least `\footnotesize`.
+
 ## Final Checklist
 
 - [ ] Question-type mix table against the most recent exam of the same kind (counts and points per type), shown to the instructor with the key table; every grid of small boxes says what goes in a box
@@ -302,5 +311,6 @@ Before considering the exam complete:
 - [ ] Case studies test application, not memorization
 - [ ] Both exam.pdf and exam-solution.pdf compile successfully
 - [ ] Solutions are properly hidden/shown using macros
-- [ ] `rubric.yaml` generated into instructor-data from the solutions and points, read against the exam, and `gradescope selftest` passes
+- [ ] `rubric.yaml` generated into instructor-data from the solutions and points, read against the exam, and `gradescope selftest` passes, re-run after the last change to the exam
+- [ ] Every drawn answer is wrapped in `\answerfigure`, and no rubric part is worth 0
 - [ ] Legal terminology is precise and accurate
