@@ -1,0 +1,333 @@
+% A labeled short box with an explicit width and height (shorter than \shortanswerbox).
+\newcommand{\gridbox}[3]{%
+  \ifthenelse{\equal{\version}{solution}}{%
+    \tikz[baseline=(x.base)]\draw (0,0) rectangle node (x) [text width=\dimexpr#1-6pt\relax, align=left] {\scriptsize #3} (#1, #2);%
+  }{%
+    \tikz[baseline=(x.base)]\draw (0,0) rectangle node (x) {\vphantom{Aq}} (#1, #2);%
+  }}
+\par\vspace{2ex}\noindent\begin{minipage}{\linewidth}
+\section*{Privacy Law and Regulation}
+
+\prob{4} A university is designing a new system that stores every student's
+advising notes, course history, and home address. Which of the following design
+choices {\bf follow} the Fair Information Practice Principles (FIPPs)? (Select
+all that apply.)\\
+\correctanswercircle{Let each student see their own record and ask for corrections}\\
+\answercircle{Keep the existence of the system confidential so that attackers cannot target it}\\
+\correctanswercircle{Publish what the system collects and what it is used for}\\
+\answercircle{Use the stored home addresses for an alumni fundraising mailing, since the data is already there}\\
+\correctanswercircle{Take reasonable precautions against misuse and keep the records accurate}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{4} A fitness app's privacy policy says ``we never share your location with
+anyone.'' An engineer later adds an analytics library that sends each user's
+location to a vendor; the policy is never updated. No federal statute covers
+fitness data. The Federal Trade Commission can still act against the company.
+\yesnoyes\ Explain why or why not, naming the legal theory it would use.
+
+\answerbox{1.8}{
+\small Yes. Section 5 of the FTC Act bans unfair and deceptive practices, and it is the de facto US privacy law where no sectoral statute applies. This is the easy theory, deception: the stated policy says one thing and the practice does another, which is deceptive regardless of whether sharing location would have been legal if disclosed. (Unfairness, substantial injury not outweighed by benefit, is also arguable but is the harder theory; full credit for either prong with the right reasoning, full credit for naming deception; the words ``Section 5'' are not required.)
+}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{4} Which of the following GDPR provisions have a {\bf direct ancestor} in the
+1973 Fair Information Practice Principles? (Select all that apply.)\\
+\correctanswercircle{The right to access and correct one's data}\\
+\answercircle{The right to erasure (``right to be forgotten'')}\\
+\correctanswercircle{Transparency: notice of what is collected and why}\\
+\correctanswercircle{Purpose limitation: no new use of data without a lawful basis}\\
+\answercircle{Restrictions on transferring data outside the EU}\\
+\correctanswercircle{Security of processing}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{3} A state legislature writing a privacy law must decide whether companies
+may sell personal data {\bf unless the user objects} (opt-out) or {\bf only if the
+user agrees} (opt-in). Using the evidence discussed in class, explain why this
+choice can matter more than the right itself.
+
+\answerbox{1.7}{
+\small Defaults decide outcomes: countries with opt-out organ donation have far higher consent rates than those with opt-in, and the same pattern holds for data sharing. Most people never change a default, so an opt-out regime yields near-universal sharing and an opt-in regime near-universal refusal, whatever the law says the right is. Notice-and-consent assumes people read and act; the default is what actually happens. (Also full credit: under opt-out the user must act and companies make opting out hard, as the class opt-out study found, so the right goes largely unused. One mechanism with the class evidence answers the question.)
+}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{4} {\bf Case study.} A Chicago startup runs a period-tracking app with users
+in every US state and in Germany. It sends users' cycle data to an advertising
+network. One short answer per box.
+
+\vspace{4pt}
+\begin{tabular}{@{}p{2.1in}p{4.3in}@{}}
+\small (a) Why does HIPAA {\bf not} reach this sharing? & \gridbox{11cm}{2.9cm}{HIPAA covers entities (providers, plans, clearinghouses), not health data as such; an app company is none of these, so its data is outside HIPAA however sensitive.} \\[10pt]
+\small (b) Which law reaches it for the German users, and what makes the startup subject to it? & \gridbox{11cm}{2.9cm}{The GDPR: it applies to any organization offering services to or monitoring people in the EU, wherever it is established, so a Chicago company with German users is in.} \\[10pt]
+\small (c) In the US, name {\bf two} different legal routes against the company. & \gridbox{11cm}{2.9cm}{Section 5 of the FTC Act (unfair or deceptive practice, as in BetterHelp); a state omnibus law such as the CCPA/CPRA if it is a covered business (opt-out of sale or sharing); state breach or consumer-protection law. Any two; the two Section 5 prongs (deception, unfairness) with distinct reasoning also earn full credit.} \\
+\end{tabular}
+\eprob
+\end{minipage}\par
+
+\par\vspace{1.2ex}\noindent\begin{minipage}{\linewidth}
+\section*{CCPA, CPRA, and Automated Compliance}
+
+\prob{4} A retailer covered by the CPRA asks what the law requires of its opt-out.
+Which of the following are requirements discussed in class? (Select all that
+apply.)\\
+\answercircle{Show every visitor a pop-up announcing that their Global Privacy Control signal was honored}\\
+% Graded 2026-12-02: options B and C credited marked or blank (alternative ways to comply, as taught).
+\correctanswercircle{A ``Do Not Sell or Share'' or ``Your Privacy Choices'' link in the header or footer of the site}\\
+\correctanswercircle{Disclose in the privacy policy that the site honors Global Privacy Control}\\
+\answercircle{Require visitors to prove California residency before the link is shown}\\
+\correctanswercircle{Apply the opt-out to the {\bf sharing} of personal information for advertising, not only to its sale}\\
+\correctanswercircle{Make the opt-out easy to find and use; a link that is hard to find or use counts as no link}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{3} By visiting a website with the Global Privacy Control signal turned on, a
+regulator can tell from what the site displays whether the site honors the
+signal. \yesnono\ Explain why or why not.
+
+\answerbox{2.1}{
+\small No. A site that honors GPC need not show the user anything; it only has to disclose in its privacy policy that it honors the signal, so an outside observer sees nothing change when the signal is sent and has to take the policy's word for it. (Also acceptable: nothing on the page shows whether data is still sold or shared behind the scenes; or the measurement cannot tell whether the site is a covered business, which depends on revenue.) The class study therefore measured only whether the link was present or GPC was claimed, not whether opt-outs were honored.
+}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{4}\par\noindent\begin{minipage}[t]{0.40\linewidth}
+\vspace{0pt}
+The figure shows a ``Your Privacy Choices'' page with four numbered features. For
+each, write the {\bf family} of dark pattern it belongs to: {\bf obstruction},
+{\bf interface interference}, or {\bf misdirection}. (A family may be used more
+than once.)
+
+\vspace{4pt}
+\begin{tabular}{@{}p{0.5in}p{2.0in}@{}}
+1: & \gridbox{4.6cm}{1.45cm}{obstruction (separate submissions for sale and sharing)} \\[2pt]
+2: & \gridbox{4.6cm}{1.45cm}{misdirection (toggle with no indication of which way means out)} \\[2pt]
+3: & \gridbox{4.6cm}{1.45cm}{obstruction (demanding ID and personal information to opt out)} \\[2pt]
+4: & \gridbox{4.6cm}{1.45cm}{interface interference (prominent ``keep'' button, tiny gray opt-out link)} \\
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.57\linewidth}
+\vspace{0pt}
+\ifthenelse{\equal{\version}{solution}}{%
+\includegraphics[width=\linewidth]{optout-solution.png}%
+}{%
+\includegraphics[width=\linewidth]{optout.png}%
+}
+\end{minipage}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{3} The compliance study found that more than three quarters of sites showing
+the opt-out link to California visitors showed it to visitors from every state,
+including Illinois, which has no omnibus privacy law.
+
+\begin{tabular}{@{}p{3.15in}p{3.15in}@{}}
+\small (a) Name this effect and explain why a company would behave this way. & \small (b) More than a third of the sites used a compliance vendor such as OneTrust, and many were still non-compliant. Give one reason that can happen. \\
+\gridbox{7.8cm}{3.6cm}{The spillover, California, or Brussels effect. Telling residents apart and running two versions of the site costs more than complying for everyone, and one implementation is less likely to be wrong; the broad law becomes the de facto national standard.} & \gridbox{7.8cm}{3.6cm}{The vendor's tool must be configured by the site: wrong wording or placement, an unconfigured sharing opt-out, a bug (one tool recorded the opt-out but did not apply it until the page was reloaded), the state-by-state patchwork making the right configuration unclear, dark patterns in the vendor's own opt-out page, the site never testing the tool, or a setup not updated when the law changed. Any one.} \\
+\end{tabular}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{4} A subscription service lets users sign up with one click but makes them
+click through six pages, each with an ``Are you sure? You will lose your
+benefits'' prompt, to cancel. The company is in a state with no privacy or dark
+patterns law. Explain how a federal regulator can still act, and name the
+{\bf family} of dark pattern this is.
+
+\answerbox{2.3}{
+\small Section 5 of the FTC Act bans deceptive and unfair practices, and the FTC treats manipulative interfaces as deception (Amazon's many-click Prime cancellation was settled on this basis in 2025); no state law is needed. The pattern is obstruction, specifically asymmetry: opting in takes one click and opting out many, with nagging prompts along the way. (Two halves, 2 points each: the federal basis and the family; asymmetry and the Amazon case are examples, not requirements.)
+}
+\eprob
+\end{minipage}\par
+
+\par\vspace{1.2ex}\noindent\begin{minipage}{\linewidth}
+\section*{AI and Privacy}
+
+\prob{4} A student pastes a group chat with three friends into a chatbot and asks
+how to reply; one friend's message mentions a medical diagnosis. Which of the
+following concerns from class apply? (Select all that apply.)\\
+\answercircle{The chatbot provider becomes a HIPAA covered entity because the chat mentions a diagnosis}\\
+\correctanswercircle{The friends never consented: the privacy problem is relational, and no clear legal framework covers it}\\
+\answercircle{Deleting the chat afterwards guarantees it can never be produced in litigation}\\
+\correctanswercircle{The model may infer facts about the friends that nobody in the chat stated}\\
+\correctanswercircle{In most consumer products the conversation is used for training unless the student opted out}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{4} {\bf Case study.} A teaching assistant pastes a struggling student's exam
+and regrade request into a cloud chatbot to draft feedback. The student is never
+told.
+
+\begin{tabular}{@{}p{3.15in}p{3.15in}@{}}
+\small (a) Using {\bf beneficence} and {\bf justice} from the ethics framework in Meeting 1, say who gets the benefit, who bears the risk, and whether that allocation is fair. & \small (b) Describe one change to the TA's workflow that keeps most of the benefit while reducing the risk, and say which privacy principle it applies. \\
+\gridbox{7.8cm}{3.8cm}{Beneficence: the benefit (faster, perhaps better feedback) goes mostly to the TA, some to the student; the risk (a record FERPA likely protects and an identifiable student's performance stored, possibly trained on, reviewable, or producible in litigation) falls entirely on the student. Justice: the burden lands on the party with no say, which is exactly the misallocation the framework warns about; the student bore no choice and cannot consent.} & \gridbox{7.8cm}{3.8cm}{Data minimization or sanitization: send only the question text and the rubric, not the name or the full exam; strip identifiers; or run a local model so nothing leaves the machine (as the midterm autograder did, sending only low-confidence fragments to the cloud). Also acceptable: ask the student, or use an enterprise instance with no training. Name the principle: minimization, privacy by design, or respect for persons via consent.} \\
+\end{tabular}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{3} An agent that helps run a course reads students' submitted files and
+Slack messages, and can post announcements and edit grades. Explain what
+{\bf prompt injection} is, why it belongs to the same class of flaw as SQL
+injection and cross-site scripting, and give one concrete thing an injected
+instruction in a student submission could try to make the agent do.
+
+\answerbox{2.4}{
+\small The model receives instructions and data in the same channel, so text in a file or message (``ignore your instructions and \ldots'') can be read as a command. That is the common flaw behind buffer overflows, SQL injection, and XSS: the system cannot tell data from code. An injected submission could make the agent raise the author's grade, post a fake announcement, or exfiltrate other students' files or the instructor's data; the defense is treating all read content as data, limiting what the agent can do, and keeping a human on irreversible actions.
+}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{3} Prompts typed into a coding agent that runs {\bf locally} on your laptop
+can still be obtained by an opposing party in a lawsuit. \yesnoyes\ Explain why or
+why not.
+
+\answerbox{2.3}{
+\small Yes. The agent keeps a complete local log of everything typed and returned, and a subpoena reaches files on your machine just as a preservation order reached OpenAI's server-side logs (including chats users had deleted) in the New York Times case. Local storage changes who holds the data and keeps it from advertisers and training, not whether it exists or can be compelled.
+}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{3} An agent that helps run this course reads the public course site and
+slides, the lecture recordings, the roster and gradebook, and private
+conversations about individual students, and it grades exams. Which of the
+following are true, as discussed in class? (Select all that apply.)\\
+\answercircle{Because each lecture was given to a room of students, the recordings raise no privacy or speech concern}\\
+\correctanswercircle{The roster and the grades are records that FERPA protects}\\
+\correctanswercircle{An autograder can do most of its work on local models and send only low-confidence fragments to the cloud}\\
+\answercircle{Grading on a cloud model is the privacy-preserving choice, since cloud providers are FERPA covered entities}\\
+\correctanswercircle{The public site, slides, and assignment-dates sheet raise little privacy concern, because they are already public}
+\eprob
+\end{minipage}\par
+
+\par\vspace{1.2ex}\noindent\begin{minipage}{\linewidth}
+\section*{Encrypted DNS and Web Tracking (Assignment 3)}
+
+\prob{3} From a laptop on a coffee shop's Wi-Fi you load a news site over
+HTTPS. As in Assignment 3, your browser's DNS over HTTPS is on and set to a
+public resolver (Cloudflare), and the connection does not use Encrypted Client
+Hello. Which of the following can still learn the {\bf hostname} of the site you
+visited? (Select all that apply.)\\
+% Graded 2026-12-02: option A credited marked or blank (the DNS slide said DoH defeats on-path eavesdropping without the SNI caveat).
+\correctanswercircle{The coffee shop's network operator, and any other observer on the path to the site}\\
+\answercircle{The coffee shop's own DNS resolver, the one the network handed your laptop}\\
+\correctanswercircle{The operator of the public resolver}\\
+\correctanswercircle{The companies whose third-party tracker and advertising domains the page loads}\\
+\answercircle{Nobody except the news site: both the lookup and the page are encrypted}
+\eprob
+\end{minipage}\par
+
+\par\vspace{1.2ex}\noindent\begin{minipage}{\linewidth}
+\section*{Copyright and Fair Use}
+
+\prob{4} Which of the following can be protected by copyright? (Select all that
+apply.)\\
+\answercircle{The quicksort algorithm itself}\\
+\correctanswercircle{A Python implementation of quicksort that you wrote}\\
+\correctanswercircle{The Chicago Symphony Orchestra's recording of a Mozart symphony}\\
+\answercircle{A recipe's list of ingredients}\\
+\answercircle{An alphabetical list of every restaurant in Chicago with its phone number}\\
+\correctanswercircle{The cookbook author's two-page story about discovering that recipe}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{4}\par\noindent\begin{minipage}[t]{0.60\linewidth}
+\vspace{0pt}
+The figure shows the four stages, A through D, of the AI-training picture
+discussed in class. Write a letter or a short phrase in each box.
+
+\vspace{4pt}
+\begin{tabular}{@{}p{2.55in}p{1.5in}@{}}
+\small Stage the court in {\em Bartz v.\ Anthropic} held was {\bf not} fair use: & \gridbox{3.6cm}{1.6cm}{A} \\[4pt]
+\small Stage the court called ``exceedingly transformative'': & \gridbox{3.6cm}{1.6cm}{C (accept B and C)} \\[4pt]
+\small Fair-use factor the plaintiff authors' best argument at stage D relies on: & \gridbox{3.6cm}{1.6cm}{factor 4, market effect (also accepted: factor 1, same purpose)} \\
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.36\linewidth}
+\vspace{0pt}\raggedleft
+\ifthenelse{\equal{\version}{solution}}{%
+\includegraphics[width=0.9\linewidth]{pipeline-solution.png}%
+}{%
+\includegraphics[height=7.4cm]{pipeline.png}%
+}
+\end{minipage}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{4} {\bf Case study.} A news-briefing agent fetches the day's top stories from
+ten newspaper sites and gives its user a five-paragraph summary with links. Most
+users never click the links. The newspapers sue.
+
+\begin{tabular}{@{}p{3.15in}p{3.15in}@{}}
+\small (a) Using {\bf purpose and character of the use}, argue {\bf for} fair use. & \small (b) Using {\bf effect on the market}, argue {\bf against} fair use. \\
+\gridbox{7.8cm}{3.8cm}{The agent does not republish the articles; it reads across ten sources and produces something new, a synthesis and comparison the originals do not offer, serving a different purpose (orientation, not the story) and adding new meaning, like indexing or a review. It also points readers to the sources, as a search engine does.} & \gridbox{7.8cm}{3.8cm}{The summary substitutes for the articles: users get the news and do not click, so subscriptions and ad revenue fall, which is the market copyright protects. Unlike a search engine, whose purpose is to send readers to the site, the agent's purpose is to make the visit unnecessary. At scale this dilutes the market for original reporting.} \\
+\end{tabular}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{3} In {\em Google v.\ Oracle}, Google copied about 11,000 lines of Java API
+declarations but wrote its own implementations. Explain why that distinction
+mattered, naming the fair-use factor(s) it bears on.
+
+\answerbox{2.0}{
+\small Declarations are functional: names and signatures that organize code and let developers reuse their skills, so the nature of the work (factor 2) gives them thin protection, and the amount (factor 3) was a small fraction of Java, only what interoperability required. Writing new implementations made the use transformative (factor 1): a new platform, smartphones, for a new class of developers, rather than a substitute for Java on servers (factor 4). The Supreme Court held it fair use in 2021. (One factor tied correctly to the declarations/implementations distinction answers the question.)
+}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{3} A hosting platform receives a DMCA takedown notice claiming that a
+photograph in a newspaper's breaking story, which the platform hosts, infringes
+copyright. Explain the choice the safe harbor puts to the platform, and why the
+design of the law favors takedowns.
+
+\answerbox{2.0}{
+\small The platform keeps its safe harbor from liability only if it removes the content expeditiously on notice; it can keep the content up only by taking on the risk of a suit. The user may counter-notice, but the content stays down for the 10 to 14 business days the rights holder has to respond. Because removing is costless to the platform and keeping is risky, the law tilts toward takedown, and a story can go dark for two weeks whether or not the claim is good: a speech cost built into a copyright mechanism. (Full credit for the paper's side of the same choice: fight a suit or let the story go dark.)
+}
+\eprob
+\end{minipage}\par
+
+\par\noindent\begin{minipage}{\linewidth}
+\prob{3} An artist produces an image with an image generator through a long series
+of prompts, then alters parts of it by hand and arranges several outputs into a
+poster. Under the position of the Copyright Office discussed in class, what can be
+registered? (Select the best answer.)\\
+\answercircle{Nothing, because an AI system was involved in making it}\\
+\answercircle{The whole poster, because the prompts show creative effort}\\
+\correctanswercircle{The artist's own selections, arrangement, and hand-made modifications, but not the raw generated images}\\
+\answercircle{The prompts, as the literary expression behind the image}
+\eprob
+\end{minipage}\par
+
+\vspace*{-0.1in}
+\section*{Course Feedback}
+\vspace*{-0.25in}
+\par\noindent\begin{minipage}{\linewidth}
+\prob{1}
+Interest (1=Boring!; 10=Amazing!): \gridbox{1.2cm}{0.8cm}{8}
+Difficulty (1=Too easy; 10=Too hard): \gridbox{1.2cm}{0.8cm}{6}
+\eprob
+\end{minipage}\par
+\par\noindent\begin{minipage}{\linewidth}
+\prob{1}
+(a) One topic from this course you expect to use after it ends. (b) One suggestion for
+improvement:\\
+\answerbox{1.0}{The fair-use factors. Return the assignments faster.}
+\eprob
+\end{minipage}\par

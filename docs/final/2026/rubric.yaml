@@ -1,0 +1,954 @@
+# Grading rubric. Generated from the exam source, then edited by hand.
+# Edit points, criteria, and select_all_policy freely; `grade` re-reads it.
+# select_all_policy: one of right_minus_wrong, per_option, all_or_nothing
+title: Security, Privacy, and Consumer Protection Final, Autumn 2026
+source_dir: /Users/feamster/Dropbox/Tmp/exams/security/final/2026
+total_points: 80.0
+select_all_policy: right_minus_wrong
+round_to: 0.25
+questions:
+- number: 1
+  points: 4.0
+  section: Privacy Law and Regulation
+  text: A university is designing a new system that stores every student's advising notes, course history,
+    and home address. Which of the following design choices follow the Fair Information Practice Principles
+    (FIPPs)? (Select all that apply.)
+  parts:
+  - kind: choice
+    options:
+    - text: Let each student see their own record and ask for corrections
+      correct: true
+      label: A
+    - text: Keep the existence of the system confidential so that attackers cannot target it
+      correct: false
+      label: B
+    - text: Publish what the system collects and what it is used for
+      correct: true
+      label: C
+    - text: Use the stored home addresses for an alumni fundraising mailing, since the data is already
+        there
+      correct: false
+      label: D
+    - text: Take reasonable precautions against misuse and keep the records accurate
+      correct: true
+      label: E
+    prompt: A university is designing a new system that stores every student's advising notes, course
+      history, and home address. Which of the following design choices follow the Fair Information Practice
+      Principles (FIPPs)? (Select all that apply.)
+    select_all: true
+    id: '1'
+    points: 4.0
+- number: 2
+  points: 4.0
+  section: Privacy Law and Regulation
+  text: A fitness app's privacy policy says "we never share your location with anyone." An engineer later
+    adds an analytics library that sends each user's location to a vendor; the policy is never updated.
+    No federal statute covers fitness data. The Federal Trade Commission can still act against the company.
+    Explain why or why not, naming the legal theory it would use.
+  parts:
+  - kind: yes_no
+    prompt: A fitness app's privacy policy says "we never share your location with anyone." An engineer
+      later adds an analytics library that sends each user's location to a vendor; the policy is never
+      updated. No federal statute covers fitness data. The Federal Trade Commission can still act against
+      the company.
+    answer: 'yes'
+    id: 2a
+    points: 1.0
+  - kind: free
+    prompt: Explain why or why not, naming the legal theory it would use.
+    solution: 'Yes. Section 5 of the FTC Act bans unfair and deceptive practices, and it is the de facto
+      US privacy law where no sectoral statute applies. This is the easy theory, deception: the stated
+      policy says one thing and the practice does another, which is deceptive regardless of whether sharing
+      location would have been legal if disclosed. (Unfairness, substantial injury not outweighed by benefit,
+      is also arguable but is the harder theory; full credit for either prong with the right reasoning,
+      full credit for naming deception.)'
+    height_in: 1.8
+    id: 2b
+    points: 3.0
+    explains: 2a
+    criteria:
+    - id: key
+      points: 3.0
+      description: 'Yes. Section 5 of the FTC Act bans unfair and deceptive practices, and it is the de
+        facto US privacy law where no sectoral statute applies. This is the easy theory, deception: the
+        stated policy says one thing and the practice does another, which is deceptive regardless of whether
+        sharing location would have been legal if disclosed. (Unfairness, substantial injury not outweighed
+        by benefit, is also arguable but is the harder theory; full credit for either prong with the right
+        reasoning, full credit for naming deception.)'
+    note: 'Review Dec 2 2026: Full credit for naming deception (a deceptive practice / broken promise,
+      the practice contradicting the stated policy) even without citing ''Section 5''; the question asks
+      for the legal theory, and deception is it. Also full credit for Section 5 plus ''the company broke
+      its own privacy policy'' without the word ''deception'', and for ''unfair and deceptive practices''
+      tied to this case, the BetterHelp precedent, or the sectoral gap. Do not deduct for omitting ''Section
+      5'' or for not restating the mismatch.'
+- number: 3
+  points: 4.0
+  section: Privacy Law and Regulation
+  text: Which of the following GDPR provisions have a direct ancestor in the 1973 Fair Information Practice
+    Principles? (Select all that apply.)
+  parts:
+  - kind: choice
+    options:
+    - text: The right to access and correct one's data
+      correct: true
+      label: A
+    - text: The right to erasure ("right to be forgotten")
+      correct: false
+      label: B
+    - text: 'Transparency: notice of what is collected and why'
+      correct: true
+      label: C
+    - text: 'Purpose limitation: no new use of data without a lawful basis'
+      correct: true
+      label: D
+    - text: Restrictions on transferring data outside the EU
+      correct: false
+      label: E
+    - text: Security of processing
+      correct: true
+      label: F
+    prompt: Which of the following GDPR provisions have a direct ancestor in the 1973 Fair Information
+      Practice Principles? (Select all that apply.)
+    select_all: true
+    id: '3'
+    points: 4.0
+- number: 4
+  points: 3.0
+  section: Privacy Law and Regulation
+  text: A state legislature writing a privacy law must decide whether companies may sell personal data
+    unless the user objects (opt-out) or only if the user agrees (opt-in). Using the evidence discussed
+    in class, explain why this choice can matter more than the right itself.
+  parts:
+  - kind: free
+    prompt: A state legislature writing a privacy law must decide whether companies may sell personal
+      data unless the user objects (opt-out) or only if the user agrees (opt-in). Using the evidence discussed
+      in class, explain why this choice can matter more than the right itself.
+    solution: 'Defaults decide outcomes: countries with opt-out organ donation have far higher consent
+      rates than those with opt-in, and the same pattern holds for data sharing. Most people never change
+      a default, so an opt-out regime yields near-universal sharing and an opt-in regime near-universal
+      refusal, whatever the law says the right is. Notice-and-consent assumes people read and act; the
+      default is what actually happens.'
+    height_in: 1.7
+    id: '4'
+    points: 3.0
+    criteria:
+    - id: key
+      points: 3.0
+      description: 'Defaults decide outcomes: countries with opt-out organ donation have far higher consent
+        rates than those with opt-in, and the same pattern holds for data sharing. Most people never change
+        a default, so an opt-out regime yields near-universal sharing and an opt-in regime near-universal
+        refusal, whatever the law says the right is. Notice-and-consent assumes people read and act; the
+        default is what actually happens.'
+    note: 'Review Dec 2 2026: Full credit (3) for: most people keep the default / ''the default decides'',
+      supported by the class evidence (opt-in vs opt-out organ donation, or opt-in vs opt-out consent
+      rates). Do not also require the data-sharing link (the question is about data), the notice-and-consent
+      point, or both directions spelled out. The mechanism without specific class evidence earns 2.5.
+      Also credit the opt-out friction / dark-pattern reading: under opt-out the user must act, and companies
+      make opting out hard (dark patterns, failed opt-outs), so the right goes largely unused and the
+      regime choice decides the outcome. Full credit (3) with class evidence (the Illinois/CCPA opt-out
+      compliance study, e.g. about half of sites with a dark pattern, or about 30% of opt-outs failing);
+      2.5 without specific evidence. This is the burden-of-action side of the same default effect; the
+      PrivacyLaw slide notes link opt-in/opt-out directly to the Meeting 12 dark-patterns research.'
+- number: 5
+  points: 4.0
+  section: Privacy Law and Regulation
+  text: Case study. A Chicago startup runs a period-tracking app with users in every US state and in Germany.
+    It sends users' cycle data to an advertising network. One short answer per box. p2.1inp4.3in@ (a)
+    Why does HIPAA not reach this sharing? & [10pt] (b) Which law reaches it for the German users, and
+    what makes the startup subject to it? & [10pt] (c) In the US, name two different legal routes against
+    the company. &
+  parts:
+  - kind: short
+    grid: true
+    label: (a) Why does HIPAA not reach this sharing?
+    prompt: (a) Why does HIPAA not reach this sharing?
+    solution: HIPAA covers entities (providers, plans, clearinghouses), not health data as such; an app
+      company is none of these, so its data is outside HIPAA however sensitive.
+    width_in: 4.33
+    height_in: 1.14
+    id: 5a
+    points: 1.5
+    criteria:
+    - id: key
+      points: 1.5
+      description: HIPAA covers entities (providers, plans, clearinghouses), not health data as such;
+        an app company is none of these, so its data is outside HIPAA however sensitive.
+    note: 'Review Dec 2 2026: ''HIPAA covers entities, not data'' (or ''covers who holds the data'', or
+      ''only covers providers/medical professionals, which the app is not'') earns full credit on its
+      own; the app''s not being a covered entity is implied. ''Independent apps fall outside HIPAA / it
+      doesn''t cover all health data'' without the entity reason earns 1.0.'
+  - kind: short
+    grid: true
+    label: (b) Which law reaches it for the German users, and what makes the startup subject to it?
+    prompt: (b) Which law reaches it for the German users, and what makes the startup subject to it?
+    solution: 'The GDPR: it applies to any organization offering services to or monitoring people in the
+      EU, wherever it is established, so a Chicago company with German users is in.'
+    width_in: 4.33
+    height_in: 1.14
+    id: 5b
+    points: 1.5
+    criteria:
+    - id: key
+      points: 1.5
+      description: 'The GDPR: it applies to any organization offering services to or monitoring people
+        in the EU, wherever it is established, so a Chicago company with German users is in.'
+    note: 'Review Dec 2 2026: GDPR plus ''it has (serves) German/EU users'' is a sufficient basis (already
+      full for 12, 27, 29). GDPR tied to the German users without an explicit ''because'' earns 1.0. GDPR
+      with no basis or a wrong basis (cross-border transfers, special-category data, Brussels effect)
+      earns 0.75: half of a two-part question.'
+  - kind: short
+    grid: true
+    label: (c) In the US, name two different legal routes against the company.
+    prompt: (c) In the US, name two different legal routes against the company.
+    solution: Section 5 of the FTC Act (unfair or deceptive practice, as in BetterHelp); a state omnibus
+      law such as the CCPA/CPRA if it is a covered business (opt-out of sale or sharing); state breach
+      or consumer-protection law. Any two; the two Section 5 prongs (deception, unfairness) with distinct
+      reasoning also earn full credit.
+    width_in: 4.33
+    height_in: 1.14
+    id: 5c
+    points: 1.0
+    criteria:
+    - id: key
+      points: 1.0
+      description: Section 5 of the FTC Act (unfair or deceptive practice, as in BetterHelp); a state
+        omnibus law such as the CCPA/CPRA if it is a covered business (opt-out of sale or sharing); state
+        breach or consumer-protection law. Any two; the two Section 5 prongs (deception, unfairness) with
+        distinct reasoning also earn full credit.
+    note: Any two distinct routes earn full credit, including the two Section 5 prongs (deception and
+      unfairness) argued separately.
+- number: 6
+  points: 4.0
+  section: CCPA, CPRA, and Automated Compliance
+  text: A retailer covered by the CPRA asks what the law requires of its opt-out. Which of the following
+    are requirements discussed in class? (Select all that apply.)
+  parts:
+  - kind: choice
+    options:
+    - text: Show every visitor a pop-up announcing that their Global Privacy Control signal was honored
+      correct: false
+      label: A
+    - text: A "Do Not Sell or Share" or "Your Privacy Choices" link in the header or footer of the site
+      correct: either
+      label: B
+    - text: Disclose in the privacy policy that the site honors Global Privacy Control
+      correct: either
+      label: C
+    - text: Require visitors to prove California residency before the link is shown
+      correct: false
+      label: D
+    - text: Apply the opt-out to the sharing of personal information for advertising, not only to its
+        sale
+      correct: true
+      label: E
+    - text: Make the opt-out easy to find and use; a link that is hard to find or use counts as no link
+      correct: true
+      label: F
+    prompt: A retailer covered by the CPRA asks what the law requires of its opt-out. Which of the following
+      are requirements discussed in class? (Select all that apply.)
+    select_all: true
+    id: '6'
+    points: 4.0
+- number: 7
+  points: 3.0
+  section: CCPA, CPRA, and Automated Compliance
+  text: By visiting a website with the Global Privacy Control signal turned on, a regulator can tell from
+    what the site displays whether the site honors the signal. Explain why or why not.
+  parts:
+  - kind: yes_no
+    prompt: By visiting a website with the Global Privacy Control signal turned on, a regulator can tell
+      from what the site displays whether the site honors the signal.
+    answer: 'no'
+    id: 7a
+    points: 1.0
+  - kind: free
+    prompt: Explain why or why not.
+    solution: 'No. A site that honors GPC need not show the user anything; it only has to disclose in
+      its privacy policy that it honors the signal, so an outside observer sees nothing change when the
+      signal is sent and has to take the policy''s word for it. (Also acceptable: the measurement cannot
+      tell whether the site is a covered business, which depends on revenue.) The class study therefore
+      measured only whether the link was present or GPC was claimed, not whether opt-outs were honored.'
+    height_in: 2.1
+    id: 7b
+    points: 2.0
+    explains: 7a
+    criteria:
+    - id: key
+      points: 2.0
+      description: 'No. A site that honors GPC need not show the user anything; it only has to disclose
+        in its privacy policy that it honors the signal, so an outside observer sees nothing change when
+        the signal is sent and has to take the policy''s word for it. (Also acceptable: the measurement
+        cannot tell whether the site is a covered business, which depends on revenue.) The class study
+        therefore measured only whether the link was present or GPC was claimed, not whether opt-outs
+        were honored.'
+    note: 'Full credit for either reason: the site need show nothing when it honors the signal (only the
+      privacy policy discloses it), or an outside measurement cannot tell whether the site is a covered
+      business. Review Dec 2 2026: Also give full credit for: what the site displays cannot show whether
+      it actually stops selling/sharing behind the scenes (backend/data flows must be tested), or GPC
+      support is only a claim the regulator must take on trust. This is the same point as the key from
+      the other side.'
+- number: 8
+  points: 4.0
+  section: CCPA, CPRA, and Automated Compliance
+  text: '[t]0.40 The figure shows a "Your Privacy Choices" page with four numbered features. For each,
+    write the family of dark pattern it belongs to: obstruction, interface interference, or misdirection.
+    (A family may be used more than once.) p0.5inp2.0in@ 1: & [2pt] 2: & [2pt] 3: & [2pt] 4: & [t]0.57
+    solution'
+  parts:
+  - kind: short
+    grid: true
+    label: '1'
+    prompt: '1'
+    solution: obstruction (separate submissions for sale and sharing)
+    width_in: 1.81
+    height_in: 0.57
+    id: 8a
+    points: 1.0
+    criteria:
+    - id: key
+      points: 1.0
+      description: obstruction (separate submissions for sale and sharing)
+  - kind: short
+    grid: true
+    label: '2'
+    prompt: '2'
+    solution: misdirection (toggle with no indication of which way means out)
+    width_in: 1.81
+    height_in: 0.57
+    id: 8b
+    points: 1.0
+    criteria:
+    - id: key
+      points: 1.0
+      description: misdirection (toggle with no indication of which way means out)
+  - kind: short
+    grid: true
+    label: '3'
+    prompt: '3'
+    solution: obstruction (demanding ID and personal information to opt out)
+    width_in: 1.81
+    height_in: 0.57
+    id: 8c
+    points: 1.0
+    criteria:
+    - id: key
+      points: 1.0
+      description: obstruction (demanding ID and personal information to opt out)
+  - kind: short
+    grid: true
+    label: '4'
+    prompt: '4'
+    solution: interface interference (prominent "keep" button, tiny gray opt-out link)
+    width_in: 1.81
+    height_in: 0.57
+    id: 8d
+    points: 1.0
+    criteria:
+    - id: key
+      points: 1.0
+      description: interface interference (prominent "keep" button, tiny gray opt-out link)
+- number: 9
+  points: 3.0
+  section: CCPA, CPRA, and Automated Compliance
+  text: The compliance study found that more than three quarters of sites showing the opt-out link to
+    California visitors showed it to visitors from every state, including Illinois, which has no omnibus
+    privacy law. p3.15inp3.15in@ (a) Name this effect and explain why a company would behave this way.
+    & (b) More than a third of the sites used a compliance vendor such as OneTrust, and many were still
+    non-compliant. Give one reason that can happen. &
+  parts:
+  - kind: short
+    grid: true
+    label: (a) Name this effect and explain why a company would behave this way.
+    prompt: (a) Name this effect and explain why a company would behave this way.
+    solution: The spillover, California, or Brussels effect. Telling residents apart and running two versions
+      of the site costs more than complying for everyone, and one implementation is less likely to be
+      wrong; the broad law becomes the de facto national standard.
+    width_in: 3.07
+    height_in: 1.42
+    id: 9a
+    points: 1.5
+    criteria:
+    - id: key
+      points: 1.5
+      description: The spillover, California, or Brussels effect. Telling residents apart and running
+        two versions of the site costs more than complying for everyone, and one implementation is less
+        likely to be wrong; the broad law becomes the de facto national standard.
+  - kind: short
+    grid: true
+    label: (b) More than a third of the sites used a compliance vendor such as OneTrust, and many were
+      still non-compliant. Give one reason that can happen.
+    prompt: (b) More than a third of the sites used a compliance vendor such as OneTrust, and many were
+      still non-compliant. Give one reason that can happen.
+    solution: 'The vendor''s tool must be configured by the site: wrong wording or placement, an unconfigured
+      sharing opt-out, a bug (one tool recorded the opt-out but did not apply it until the page was reloaded),
+      or the state-by-state patchwork making the right configuration unclear. Any one.'
+    width_in: 3.07
+    height_in: 1.42
+    id: 9b
+    points: 1.5
+    criteria:
+    - id: key
+      points: 1.5
+      description: 'The vendor''s tool must be configured by the site: wrong wording or placement, an
+        unconfigured sharing opt-out, a bug (one tool recorded the opt-out but did not apply it until
+        the page was reloaded), or the state-by-state patchwork making the right configuration unclear.
+        Any one.'
+    note: 'Review Dec 2 2026: Also accept: dark patterns built into the vendor''s opt-out UI, the site
+      not testing/verifying the vendor tool, the vendor setup not updated when the law changed, or the
+      site misunderstanding what the law requires. All are in the lecture notes (slides 12-Compliance,
+      Opt-Out Control Methods and RQ2 notes).'
+- number: 10
+  points: 4.0
+  section: CCPA, CPRA, and Automated Compliance
+  text: A subscription service lets users sign up with one click but makes them click through six pages,
+    each with an "Are you sure? You will lose your benefits" prompt, to cancel. The company is in a state
+    with no privacy or dark patterns law. Explain how a federal regulator can still act, and name the
+    family of dark pattern this is.
+  parts:
+  - kind: free
+    prompt: A subscription service lets users sign up with one click but makes them click through six
+      pages, each with an "Are you sure? You will lose your benefits" prompt, to cancel. The company is
+      in a state with no privacy or dark patterns law. Explain how a federal regulator can still act,
+      and name the family of dark pattern this is.
+    solution: 'Section 5 of the FTC Act bans deceptive and unfair practices, and the FTC treats manipulative
+      interfaces as deception (Amazon''s many-click Prime cancellation was settled on this basis in 2025);
+      no state law is needed. The pattern is obstruction, specifically asymmetry: opting in takes one
+      click and opting out many, with nagging prompts along the way.'
+    height_in: 2.3
+    id: '10'
+    points: 4.0
+    criteria:
+    - id: federal
+      points: 2.0
+      description: 'How a federal regulator can act: Section 5 of the FTC Act bans deceptive and unfair
+        practices, and the FTC treats manipulative interfaces as deception or unfairness (e.g. Amazon''s
+        Prime cancellation, settled 2025); no state law is needed.'
+    - id: family
+      points: 2.0
+      description: 'The family: obstruction (asymmetry, one click in and many out, is an example, not
+        a requirement).'
+    note: 'Review Dec 2 2026: Score as two halves; the question asks only (1) how a federal regulator
+      can act and (2) the family. Do NOT require ''asymmetry'', the Amazon case, or a long explanation.
+      Federal basis (2): FTC plus Section 5 or ''deceptive/unfair practices'' = 2 (deception or unfairness
+      both fine); deceptive/unfair practice without naming FTC/Section 5, or FTC with the Amazon/Iliad
+      precedent but no theory = 1.5; FTC named alone = 1; a state law (CPRA, CPPA, CCPA regs 7004) = 0.
+      Family (2): obstruction = 2; only ''asymmetry'' = 1.'
+- number: 11
+  points: 4.0
+  section: AI and Privacy
+  text: A student pastes a group chat with three friends into a chatbot and asks how to reply; one friend's
+    message mentions a medical diagnosis. Which of the following concerns from class apply? (Select all
+    that apply.)
+  parts:
+  - kind: choice
+    options:
+    - text: The chatbot provider becomes a HIPAA covered entity because the chat mentions a diagnosis
+      correct: false
+      label: A
+    - text: 'The friends never consented: the privacy problem is relational, and no clear legal framework
+        covers it'
+      correct: true
+      label: B
+    - text: Deleting the chat afterwards guarantees it can never be produced in litigation
+      correct: false
+      label: C
+    - text: The model may infer facts about the friends that nobody in the chat stated
+      correct: true
+      label: D
+    - text: In most consumer products the conversation is used for training unless the student opted out
+      correct: true
+      label: E
+    prompt: A student pastes a group chat with three friends into a chatbot and asks how to reply; one
+      friend's message mentions a medical diagnosis. Which of the following concerns from class apply?
+      (Select all that apply.)
+    select_all: true
+    id: '11'
+    points: 4.0
+- number: 12
+  points: 4.0
+  section: AI and Privacy
+  text: Case study. A teaching assistant pastes a struggling student's exam and regrade request into a
+    cloud chatbot to draft feedback. The student is never told. p3.15inp3.15in@ (a) Using beneficence
+    and justice from the ethics framework in Meeting 1, say who gets the benefit, who bears the risk,
+    and whether that allocation is fair. & (b) Describe one change to the TA's workflow that keeps most
+    of the benefit while reducing the risk, and say which privacy principle it applies. &
+  parts:
+  - kind: short
+    grid: true
+    label: (a) Using beneficence and justice from the ethics framework in Meeting 1, say who gets the
+      benefit, who bears the risk, and whether that allocation is fair.
+    prompt: (a) Using beneficence and justice from the ethics framework in Meeting 1, say who gets the
+      benefit, who bears the risk, and whether that allocation is fair.
+    solution: 'Beneficence: the benefit (faster, perhaps better feedback) goes mostly to the TA, some
+      to the student; the risk (a record FERPA likely protects and an identifiable student''s performance
+      stored, possibly trained on, reviewable, or producible in litigation) falls entirely on the student.
+      Justice: the burden lands on the party with no say, which is exactly the misallocation the framework
+      warns about; the student bore no choice and cannot consent.'
+    width_in: 3.07
+    height_in: 1.5
+    id: 12a
+    points: 2.0
+    criteria:
+    - id: key
+      points: 2.0
+      description: 'Beneficence: the benefit (faster, perhaps better feedback) goes mostly to the TA,
+        some to the student; the risk (a record FERPA likely protects and an identifiable student''s performance
+        stored, possibly trained on, reviewable, or producible in litigation) falls entirely on the student.
+        Justice: the burden lands on the party with no say, which is exactly the misallocation the framework
+        warns about; the student bore no choice and cannot consent.'
+    note: 'Whether a scanned exam is a FERPA record was left open in class; do not dock a student who
+      hedges on FERPA. Full credit for (1) who benefits (the TA, partly the student), (2) who bears the
+      risk (the student), and (3) a fairness verdict backed by any justice reason: the student had no
+      say/never consented, one party gets the benefit while another bears the risk (asymmetry), the risk
+      outweighs the benefit, or it violates the student''s FERPA rights. No-say/consent is one acceptable
+      reason, not a required one. A bare ''unfair'' with no reason, or no verdict at all, earns 1.5.'
+  - kind: short
+    grid: true
+    label: (b) Describe one change to the TA's workflow that keeps most of the benefit while reducing
+      the risk, and say which privacy principle it applies.
+    prompt: (b) Describe one change to the TA's workflow that keeps most of the benefit while reducing
+      the risk, and say which privacy principle it applies.
+    solution: 'Data minimization or sanitization: send only the question text and the rubric, not the
+      name or the full exam; strip identifiers; or run a local model so nothing leaves the machine (as
+      the midterm autograder did, sending only low-confidence fragments to the cloud). Also acceptable:
+      ask the student, or use an enterprise instance with no training. Name the principle: minimization,
+      privacy by design, or respect for persons via consent.'
+    width_in: 3.07
+    height_in: 1.5
+    id: 12b
+    points: 2.0
+    criteria:
+    - id: key
+      points: 2.0
+      description: 'Data minimization or sanitization: send only the question text and the rubric, not
+        the name or the full exam; strip identifiers; or run a local model so nothing leaves the machine
+        (as the midterm autograder did, sending only low-confidence fragments to the cloud). Also acceptable:
+        ask the student, or use an enterprise instance with no training. Name the principle: minimization,
+        privacy by design, or respect for persons via consent.'
+- number: 13
+  points: 3.0
+  section: AI and Privacy
+  text: An agent that helps run a course reads students' submitted files and Slack messages, and can post
+    announcements and edit grades. Explain what prompt injection is, why it belongs to the same class
+    of flaw as SQL injection and cross-site scripting, and give one concrete thing an injected instruction
+    in a student submission could try to make the agent do.
+  parts:
+  - kind: free
+    prompt: An agent that helps run a course reads students' submitted files and Slack messages, and can
+      post announcements and edit grades. Explain what prompt injection is, why it belongs to the same
+      class of flaw as SQL injection and cross-site scripting, and give one concrete thing an injected
+      instruction in a student submission could try to make the agent do.
+    solution: 'The model receives instructions and data in the same channel, so text in a file or message
+      ("ignore your instructions and ") can be read as a command. That is the common flaw behind buffer
+      overflows, SQL injection, and XSS: the system cannot tell data from code. An injected submission
+      could make the agent raise the author''s grade, post a fake announcement, or exfiltrate other students''
+      files or the instructor''s data; the defense is treating all read content as data, limiting what
+      the agent can do, and keeping a human on irreversible actions.'
+    height_in: 2.4
+    id: '13'
+    points: 3.0
+    criteria:
+    - id: key
+      points: 3.0
+      description: 'The model receives instructions and data in the same channel, so text in a file or
+        message ("ignore your instructions and ") can be read as a command. That is the common flaw behind
+        buffer overflows, SQL injection, and XSS: the system cannot tell data from code. An injected submission
+        could make the agent raise the author''s grade, post a fake announcement, or exfiltrate other
+        students'' files or the instructor''s data; the defense is treating all read content as data,
+        limiting what the agent can do, and keeping a human on irreversible actions.'
+    note: 'Review Dec 2 2026: Full credit when the answer gives (1) instructions and data share one channel
+      / the model cannot tell data from instructions, (2) the link to SQL injection/XSS, which may be
+      the same sentence ("like SQL/XSS, it can''t tell data from instructions", "data expected, code given",
+      "prompts get executed like code"), and (3) any concrete injected goal. Do not require the reason
+      and the class link as separate sentences, and accept any concrete attempted action, including outside
+      the agent''s listed tools.'
+- number: 14
+  points: 3.0
+  section: AI and Privacy
+  text: Prompts typed into a coding agent that runs locally on your laptop can still be obtained by an
+    opposing party in a lawsuit. Explain why or why not.
+  parts:
+  - kind: yes_no
+    prompt: Prompts typed into a coding agent that runs locally on your laptop can still be obtained by
+      an opposing party in a lawsuit.
+    answer: 'yes'
+    id: 14a
+    points: 1.0
+  - kind: free
+    prompt: Explain why or why not.
+    solution: Yes. The agent keeps a complete local log of everything typed and returned, and a subpoena
+      reaches files on your machine just as a preservation order reached OpenAI's server-side logs (including
+      chats users had deleted) in the New York Times case. Local storage changes who holds the data and
+      keeps it from advertisers and training, not whether it exists or can be compelled.
+    height_in: 2.3
+    id: 14b
+    points: 2.0
+    explains: 14a
+    criteria:
+    - id: key
+      points: 2.0
+      description: Yes. The agent keeps a complete local log of everything typed and returned, and a subpoena
+        reaches files on your machine just as a preservation order reached OpenAI's server-side logs (including
+        chats users had deleted) in the New York Times case. Local storage changes who holds the data
+        and keeps it from advertisers and training, not whether it exists or can be compelled.
+    note: 'Review Dec 2 2026: Full credit for one correct reason (policy 4): the prompts persist on the
+      laptop (agent logs, session history, files), and running locally does not shield them from subpoena,
+      discovery, or a legal hold. Logs plus subpoena/discovery, or subpoena reaching local data, is enough.
+      The NYT v. OpenAI preservation order is illustrative, not required.'
+- number: 15
+  points: 3.0
+  section: AI and Privacy
+  text: An agent that helps run this course reads the public course site and slides, the lecture recordings,
+    the roster and gradebook, and private conversations about individual students, and it grades exams.
+    Which of the following are true, as discussed in class? (Select all that apply.)
+  parts:
+  - kind: choice
+    options:
+    - text: Because each lecture was given to a room of students, the recordings raise no privacy or speech
+        concern
+      correct: false
+      label: A
+    - text: The roster and the grades are records that FERPA protects
+      correct: true
+      label: B
+    - text: An autograder can do most of its work on local models and send only low-confidence fragments
+        to the cloud
+      correct: true
+      label: C
+    - text: Grading on a cloud model is the privacy-preserving choice, since cloud providers are FERPA
+        covered entities
+      correct: false
+      label: D
+    - text: The public site, slides, and assignment-dates sheet raise little privacy concern, because
+        they are already public
+      correct: true
+      label: E
+    prompt: An agent that helps run this course reads the public course site and slides, the lecture recordings,
+      the roster and gradebook, and private conversations about individual students, and it grades exams.
+      Which of the following are true, as discussed in class? (Select all that apply.)
+    select_all: true
+    id: '15'
+    points: 3.0
+- number: 16
+  points: 3.0
+  section: Encrypted DNS and Web Tracking (Assignment 3)
+  text: From a laptop on a coffee shop's Wi-Fi you load a news site over HTTPS. As in Assignment 3, your
+    browser's DNS over HTTPS is on and set to a public resolver (Cloudflare), and the connection does
+    not use Encrypted Client Hello. Which of the following can still learn the hostname of the site you
+    visited? (Select all that apply.)
+  parts:
+  - kind: choice
+    options:
+    - text: The coffee shop's network operator, and any other observer on the path to the site
+      correct: either
+      label: A
+    - text: The coffee shop's own DNS resolver, the one the network handed your laptop
+      correct: false
+      label: B
+    - text: The operator of the public resolver
+      correct: true
+      label: C
+    - text: The companies whose third-party tracker and advertising domains the page loads
+      correct: true
+      label: D
+    - text: 'Nobody except the news site: both the lookup and the page are encrypted'
+      correct: false
+      label: E
+    prompt: From a laptop on a coffee shop's Wi-Fi you load a news site over HTTPS. As in Assignment 3,
+      your browser's DNS over HTTPS is on and set to a public resolver (Cloudflare), and the connection
+      does not use Encrypted Client Hello. Which of the following can still learn the hostname of the
+      site you visited? (Select all that apply.)
+    select_all: true
+    id: '16'
+    points: 3.0
+- number: 17
+  points: 4.0
+  section: Copyright and Fair Use
+  text: Which of the following can be protected by copyright? (Select all that apply.)
+  parts:
+  - kind: choice
+    options:
+    - text: The quicksort algorithm itself
+      correct: false
+      label: A
+    - text: A Python implementation of quicksort that you wrote
+      correct: true
+      label: B
+    - text: The Chicago Symphony Orchestra's recording of a Mozart symphony
+      correct: true
+      label: C
+    - text: A recipe's list of ingredients
+      correct: false
+      label: D
+    - text: An alphabetical list of every restaurant in Chicago with its phone number
+      correct: false
+      label: E
+    - text: The cookbook author's two-page story about discovering that recipe
+      correct: true
+      label: F
+    prompt: Which of the following can be protected by copyright? (Select all that apply.)
+    select_all: true
+    id: '17'
+    points: 4.0
+- number: 18
+  points: 4.0
+  section: Copyright and Fair Use
+  text: '[t]0.60 The figure shows the four stages, A through D, of the AI-training picture discussed in
+    class. Write a letter or a short phrase in each box. p2.55inp1.5in@ Stage the court in Bartz v. Anthropic
+    held was not fair use: & [4pt] Stage the court called "exceedingly transformative": & [4pt] Fair-use
+    factor the plaintiff authors'' best argument at stage D relies on: & [t]0.36 solution'
+  parts:
+  - kind: short
+    grid: true
+    label: Stage the court in Bartz v. Anthropic held was not fair use
+    prompt: Stage the court in Bartz v. Anthropic held was not fair use
+    solution: A
+    width_in: 1.42
+    height_in: 0.63
+    id: 18a
+    points: 1.5
+    criteria:
+    - id: key
+      points: 1.5
+      description: A
+  - kind: short
+    grid: true
+    label: Stage the court called "exceedingly transformative"
+    prompt: Stage the court called "exceedingly transformative"
+    solution: C (accept B and C)
+    width_in: 1.42
+    height_in: 0.63
+    id: 18b
+    points: 1.5
+    criteria:
+    - id: key
+      points: 1.5
+      description: C (accept B and C)
+    note: B or C, or both, earn full credit (the court called training 'exceedingly transformative' and
+      also found the scanning of bought copies fair use).
+  - kind: short
+    grid: true
+    label: Fair-use factor the plaintiff authors' best argument at stage D relies on
+    prompt: Fair-use factor the plaintiff authors' best argument at stage D relies on
+    solution: factor 4, market effect
+    width_in: 1.42
+    height_in: 0.63
+    id: 18c
+    points: 1.0
+    criteria:
+    - id: key
+      points: 1.0
+      description: factor 4, market effect
+    note: 'Accept factor 4, market effect, substitution, or market dilution (the authors'' argument that
+      outputs substitute for or dilute the market for their books). Review Dec 2 2026: Also give full
+      credit for factor 1 (purpose and character) when it is offered as the authors'' argument, e.g. that
+      the outputs serve the same purpose as the books or are not transformative: the box asks for the
+      authors'' best argument, a judgment, and since Warhol (2023) factor 1 also asks whether the use
+      serves the same purpose as the original; half the class read it this way. No credit for a stage
+      letter, for factor 2 or 3, or for an answer that argues the defendant''s side (e.g. that the use
+      is transformative).'
+- number: 19
+  points: 4.0
+  section: Copyright and Fair Use
+  text: Case study. A news-briefing agent fetches the day's top stories from ten newspaper sites and gives
+    its user a five-paragraph summary with links. Most users never click the links. The newspapers sue.
+    p3.15inp3.15in@ (a) Using purpose and character of the use, argue for fair use. & (b) Using effect
+    on the market, argue against fair use. &
+  parts:
+  - kind: short
+    grid: true
+    label: (a) Using purpose and character of the use, argue for fair use.
+    prompt: (a) Using purpose and character of the use, argue for fair use.
+    solution: The agent does not republish the articles; it reads across ten sources and produces something
+      new, a synthesis and comparison the originals do not offer, serving a different purpose (orientation,
+      not the story) and adding new meaning, like indexing or a review. It also points readers to the
+      sources, as a search engine does.
+    width_in: 3.07
+    height_in: 1.5
+    id: 19a
+    points: 2.0
+    criteria:
+    - id: key
+      points: 2.0
+      description: The agent does not republish the articles; it reads across ten sources and produces
+        something new, a synthesis and comparison the originals do not offer, serving a different purpose
+        (orientation, not the story) and adding new meaning, like indexing or a review. It also points
+        readers to the sources, as a search engine does.
+    note: 'Review Dec 2 2026: One correct factor-1 argument for fair use earns full credit (policy 4);
+      do not require all of synthesis + non-republication + links + search-engine analogy. 2.0: names
+      a concrete different purpose/function of the briefing (digest, orientation, quick overview, saving
+      time, choosing stories, ''a summary does a different job than the article'') OR synthesis/comparison/new
+      organization across the ten sources OR the links/indexing point. 1.5: argues transformative only
+      because it summarizes / does not copy verbatim / makes new text, with no different purpose. 1.0:
+      argues about LLM training rather than the agent''s use, with a ''new content, not reproduction''
+      point. 0.5: bare ''it is transformative'' with no reason, or a self-contradicting answer.'
+  - kind: short
+    grid: true
+    label: (b) Using effect on the market, argue against fair use.
+    prompt: (b) Using effect on the market, argue against fair use.
+    solution: 'The summary substitutes for the articles: users get the news and do not click, so subscriptions
+      and ad revenue fall, which is the market copyright protects. Unlike a search engine, whose purpose
+      is to send readers to the site, the agent''s purpose is to make the visit unnecessary. At scale
+      this dilutes the market for original reporting.'
+    width_in: 3.07
+    height_in: 1.5
+    id: 19b
+    points: 2.0
+    criteria:
+    - id: key
+      points: 2.0
+      description: 'The summary substitutes for the articles: users get the news and do not click, so
+        subscriptions and ad revenue fall, which is the market copyright protects. Unlike a search engine,
+        whose purpose is to send readers to the site, the agent''s purpose is to make the visit unnecessary.
+        At scale this dilutes the market for original reporting.'
+    note: 'Review Dec 2 2026: One correct factor-4 argument against fair use earns full credit (policy
+      4); the search-engine contrast and dilution are not required. 2.0: the briefing substitutes for/replaces
+      the articles AND a concrete harm follows (fewer visits or clicks, lost readership, sales, subscriptions,
+      ad revenue), or the concrete harm alone where substitution is implicit (''less clicks = less ad
+      revenue''). 1.5: substitution/competition/dilution asserted with only a general ''hurts the market''.
+      1.0: bare ''it substitutes for the newspaper''. 0: an argument that is not about the market (e.g.
+      no permission was asked).'
+- number: 20
+  points: 3.0
+  section: Copyright and Fair Use
+  text: In Google v. Oracle, Google copied about 11,000 lines of Java API declarations but wrote its own
+    implementations. Explain why that distinction mattered, naming the fair-use factor(s) it bears on.
+  parts:
+  - kind: free
+    prompt: In Google v. Oracle, Google copied about 11,000 lines of Java API declarations but wrote its
+      own implementations. Explain why that distinction mattered, naming the fair-use factor(s) it bears
+      on.
+    solution: 'Declarations are functional: names and signatures that organize code and let developers
+      reuse their skills, so the nature of the work (factor 2) gives them thin protection, and the amount
+      (factor 3) was a small fraction of Java, only what interoperability required. Writing new implementations
+      made the use transformative (factor 1): a new platform, smartphones, for a new class of developers,
+      rather than a substitute for Java on servers (factor 4). The Supreme Court held it fair use in 2021.'
+    height_in: 2.0
+    id: '20'
+    points: 3.0
+    criteria:
+    - id: key
+      points: 3.0
+      description: 'Declarations are functional: names and signatures that organize code and let developers
+        reuse their skills, so the nature of the work (factor 2) gives them thin protection, and the amount
+        (factor 3) was a small fraction of Java, only what interoperability required. Writing new implementations
+        made the use transformative (factor 1): a new platform, smartphones, for a new class of developers,
+        rather than a substitute for Java on servers (factor 4). The Supreme Court held it fair use in
+        2021.'
+    note: 'Review Dec 2 2026: The prompt asks to explain why the distinction mattered, naming the factor(s)
+      it bears on. Give full credit to any answer that ties copying only declarations / writing its own
+      implementations to at least one fair-use factor with a correct reason: factor 1 (own implementations,
+      new platform, new developers: transformative), factor 2 (declarations functional, an organizational
+      system, thin protection), or factor 3 (only what interoperability needed, a small fraction, not
+      the heart). Do not require all four factors, and do not require factor 4 (market), which bears on
+      the outcome but not on the declarations/implementations distinction. A correct reason with no factor
+      named gets half credit.'
+- number: 21
+  points: 3.0
+  section: Copyright and Fair Use
+  text: A hosting platform receives a DMCA takedown notice claiming that a photograph in a newspaper's
+    breaking story, which the platform hosts, infringes copyright. Explain the choice the safe harbor
+    puts to the platform, and why the design of the law favors takedowns.
+  parts:
+  - kind: free
+    prompt: A hosting platform receives a DMCA takedown notice claiming that a photograph in a newspaper's
+      breaking story, which the platform hosts, infringes copyright. Explain the choice the safe harbor
+      puts to the platform, and why the design of the law favors takedowns.
+    solution: 'The platform keeps its safe harbor from liability only if it removes the content expeditiously
+      on notice; it can keep the content up only by taking on the risk of a suit. The user may counter-notice,
+      but the content stays down for the 10 to 14 business days the rights holder has to respond. Because
+      removing is costless to the platform and keeping is risky, the law tilts toward takedown, and a
+      story can go dark for two weeks whether or not the claim is good: a speech cost built into a copyright
+      mechanism. (Full credit for the paper''s side of the same choice: fight a suit or let the story
+      go dark.)'
+    height_in: 2.0
+    id: '21'
+    points: 3.0
+    criteria:
+    - id: key
+      points: 3.0
+      description: 'The platform keeps its safe harbor from liability only if it removes the content expeditiously
+        on notice; it can keep the content up only by taking on the risk of a suit. The user may counter-notice,
+        but the content stays down for the 10 to 14 business days the rights holder has to respond. Because
+        removing is costless to the platform and keeping is risky, the law tilts toward takedown, and
+        a story can go dark for two weeks whether or not the claim is good: a speech cost built into a
+        copyright mechanism. (Full credit for the paper''s side of the same choice: fight a suit or let
+        the story go dark.)'
+    note: 'Full credit for the choice framed from either side: the platform (take down and keep the safe
+      harbor, or keep the content up and risk suit) or the paper (fight a suit or let the story go dark
+      for the counter-notice window). Review Dec 2 2026: Full credit when the answer gives the safe-harbor
+      choice (take down on notice and keep immunity; keeping it up risks liability, stated or clearly
+      implied) and one valid reason the design tilts to takedown: removal is costless while keeping up
+      is risky / avoids being sued; content stays down through the 10-14 business day counter-notice window
+      whether or not the claim is good; takedown happens before any legal judgment; the platform cannot
+      or need not judge fair use; speech/censorship cost. Do not require both the counter-notice window
+      and the speech cost, nor an explicit ''keep up and risk suit'' clause when the liability trade-off
+      is otherwise stated.'
+- number: 22
+  points: 3.0
+  section: Copyright and Fair Use
+  text: An artist produces an image with an image generator through a long series of prompts, then alters
+    parts of it by hand and arranges several outputs into a poster. Under the position of the Copyright
+    Office discussed in class, what can be registered? (Select the best answer.)
+  parts:
+  - kind: choice
+    options:
+    - text: Nothing, because an AI system was involved in making it
+      correct: false
+      label: A
+    - text: The whole poster, because the prompts show creative effort
+      correct: false
+      label: B
+    - text: The artist's own selections, arrangement, and hand-made modifications, but not the raw generated
+        images
+      correct: true
+      label: C
+    - text: The prompts, as the literary expression behind the image
+      correct: false
+      label: D
+    prompt: An artist produces an image with an image generator through a long series of prompts, then
+      alters parts of it by hand and arranges several outputs into a poster. Under the position of the
+      Copyright Office discussed in class, what can be registered? (Select the best answer.)
+    select_all: false
+    id: '22'
+    points: 3.0
+- number: 23
+  points: 1.0
+  section: Course Feedback
+  text: 'Interest (1=Boring!; 10=Amazing!): Difficulty (1=Too easy; 10=Too hard):'
+  parts:
+  - kind: short
+    grid: true
+    label: Interest (1=Boring!; 10=Amazing!)
+    prompt: Interest (1=Boring!; 10=Amazing!)
+    solution: '8'
+    width_in: 0.47
+    height_in: 0.31
+    id: 23a
+    points: 0.5
+    grading: completion
+  - kind: short
+    grid: true
+    label: Difficulty (1=Too easy; 10=Too hard)
+    prompt: Difficulty (1=Too easy; 10=Too hard)
+    solution: '6'
+    width_in: 0.47
+    height_in: 0.31
+    id: 23b
+    points: 0.5
+    grading: completion
+- number: 24
+  points: 1.0
+  section: Course Feedback
+  text: '(a) One topic from this course you expect to use after it ends. (b) One suggestion for improvement:'
+  parts:
+  - kind: free
+    prompt: '(a) One topic from this course you expect to use after it ends. (b) One suggestion for improvement:'
+    solution: The fair-use factors. Return the assignments faster.
+    height_in: 1.0
+    id: '24'
+    points: 1.0
+    grading: completion
+image_if_confidence: 0.8
+second_opinion: higher
+ambiguous_bubbles: favor_student
