@@ -12,7 +12,7 @@ The instructor's standing grading policy applies to this exam as to every exam: 
 
 ## Bubble reading fixes (gradescope, 2026-12-02)
 
-- The first sheets through the feeder (exams 01-06) were skewed enough that the page alignment was off by up to half a row; reading each bubble alone let empty options settle on filled neighbours and read as marked (exam-01 Q1: three filled, five read). Bubbles are now located as a block per question. Every reading that changed was checked by eye against the scan.
+- The first sheets through the feeder were skewed enough that the page alignment was off by up to half a row; reading each bubble alone let empty options settle on filled neighbours and read as marked (on one Q1, three filled read as five). Bubbles are now located as a block per question. Every reading that changed was checked by eye against the scan.
 - Two light-pencil fills (grey, not dark) read as blank; light fills now read as ambiguous, so `favor_student` applies to them.
 
 ## Roster
@@ -36,7 +36,7 @@ Class-wide decisions:
 - **One correct reason answers the question (standing policy 4), applied where the grader had used the model answer as a checklist:** 2b (deception without the words "Section 5"), 4 (the default decides, with class evidence; the opt-out dark-pattern reading also credited), 7b (the page cannot show back-end sharing), 9b (vendor-tool failure modes from the lecture notes), 12a (any justice reason for the verdict), 13 (the data/instruction confusion and its SQL/XSS link may be one sentence), 14b (local logs are still subject to subpoena; NYT v. OpenAI not required), 19a, 19b, 20 (one factor tied to the declarations/implementations distinction; factor 4 not required), 21 (one reason the law tilts to takedown).
 - **Q10** is scored as its two questions, 2 + 2: the federal basis (FTC Act Section 5) and the family (obstruction). "Asymmetry" and the Amazon case are examples, not requirements.
 - **5a, 5b:** consistency notes so the same answer earns the same points.
-- **Marks:** exam-29 Q11 drew arrows at B, D, E instead of filling bubbles (counted); exam-11 Q16 wrote an x beside D (counted). Q23b: two difficulty ratings the reader missed were read by eye.
+- **Marks** (recorded per exam in `overrides.yaml`): arrows drawn at options instead of filled bubbles counted as marks (one exam, Q11); an x written beside an option counted (one exam, Q16). Q23b: two difficulty ratings the reader missed were read by eye.
 - **Higher of independent runs:** the exam was graded more than once tonight (before and after the settings and bubble fixes); where an earlier run gave a written part a higher grade on the same answer, the higher grade stands.
 
 ## Released (2026-12-02)
