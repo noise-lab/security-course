@@ -10,7 +10,7 @@ Exams: 60. Flags appear once there are at least 5. A flagged part may be an ambi
 | 1d | short | 0.95 / 1 | mean 0.95 / 1 |  |
 | 2a | short | 0.92 / 1 | mean 0.92 / 1 |  |
 | 2b | short | 0.85 / 1 | mean 0.85 / 1 |  |
-| 2c | short | 0.82 / 1 | mean 0.82 / 1 |  |
+| 2c | short | 0.83 / 1 | mean 0.83 / 1 |  |
 | 3 | choice | 2.95 / 3 | marked: A 0%, B* 100%, C 2%, D 2%, E 0%  (* = key) |  |
 | 4a | short | 1.97 / 2 | mean 1.97 / 2 |  |
 | 4b | short | 1.62 / 2 | mean 1.62 / 2 |  |
@@ -41,7 +41,7 @@ Exams: 60. Flags appear once there are at least 5. A flagged part may be an ambi
 | 19b | free | 1.69 / 2 | mean 1.69 / 2 |  |
 | 20a | free | 1.34 / 1.5 | mean 1.34 / 1.5 |  |
 | 20b | short | 1.45 / 1.5 | mean 1.45 / 1.5 |  |
-| 21 | free | 2.43 / 3 | mean 2.43 / 3 |  |
+| 21 | free | 2.44 / 3 | mean 2.44 / 3 |  |
 | 22a | yes_no | 1.0 / 1 | 100% answered 'yes' (the key) |  |
 | 22b | free | 1.93 / 2 | mean 1.93 / 2 |  |
 | 23 | choice | 2.55 / 3 | marked: A 0%, B* 92%, C 18%, D* 88%, E* 93%  (* = key) |  |

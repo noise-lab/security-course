@@ -42,3 +42,11 @@ Class-wide decisions:
 ## Released (2026-12-02)
 
 Grades entered in the gradebook and posted to each student's Gradebook issue the evening of the exam. Regrade requests: comment on the Gradebook issue.
+
+## Regrade batch log
+
+- **2026-12-10.** 1 regrade request about the final on 3 questions (Q6,
+  Q10, Q17). All 3 kept as graded, each under a rule applied to every
+  exam (select-all scoring for Q6 and Q17; the class-wide rule for Q10's
+  legal basis), with the reason given on the issue. No score changed.
+  Class mean 76.19 of 80 (median 77.5).

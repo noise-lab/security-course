@@ -267,3 +267,8 @@ Bigger answer boxes on the final.
   giving the benefit of the doubt; 2 parts were already at full credit from
   the 2026-11-11 fixes. 12 of 60 students went up; nobody went down.
   Class mean 75.1 → 75.3 of 85 (median 75.625 → 76.125).
+- **2026-12-10.** 1 regrade request on 2 questions. Q11a was already at
+  full credit from the 2026-11-11 fix; Q21 went up half a point on
+  individual reading, and re-reading the exam raised Q2c by half a point
+  (keeping the higher score). 1 of 60 students went up; nobody went down.
+  Class mean 75.30 → 75.31 of 85 (median 76.125, unchanged).
