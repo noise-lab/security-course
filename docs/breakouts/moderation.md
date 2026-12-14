@@ -54,7 +54,7 @@ Lecture 16 works from the EU Digital Services Act enforcement (Oct 24, 2025 prel
 
 ## Breakout format note
 
-The [Moderation](../activities/moderation.md) activity is scheduled for this day, and the [LLM Moderation assignment](../assignments/moderation/README.md) may be due. Breakout A pairs directly with both.
+The [Moderation](../activities/moderation.md) activity is scheduled for this day. Breakout A pairs directly with it.
 
 ## Instructor notes
 
